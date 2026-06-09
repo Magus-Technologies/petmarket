@@ -9,7 +9,7 @@ $allowed = [
   'cirugias','hospital',
   'grooming','petshop',
   'farmacia','inventario',
-  'facturacion','plantillas','caja','personal','reportes',
+  'facturacion','notas_credito','plantillas','caja','personal','reportes',
   'whatsapp','portal','buscar',
   'ganado','permisos','calendario','sedes','compras','configuracion',
   'whatsapp_conexion','reporte_pagos','cuentas','movimientos'

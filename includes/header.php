@@ -69,6 +69,7 @@ $nav = [
   ['icon'=>'📦', 'label'=>'Inventario',       'page'=>'inventario',  'section'=>''],
   ['icon'=>'🛒', 'label'=>'Compras',           'page'=>'compras',     'section'=>''],
   ['icon'=>'🧾', 'label'=>'Facturación',      'page'=>'facturacion', 'section'=>'GESTIÓN'],
+  ['icon'=>'📝', 'label'=>'Notas Crédito/Déb.','page'=>'notas_credito','section'=>''],
   ['icon'=>'💰', 'label'=>'Caja',             'page'=>'caja',        'section'=>''],
   ['icon'=>'💳', 'label'=>'Reporte de Pagos', 'page'=>'reporte_pagos','section'=>''],
   ['icon'=>'📋', 'label'=>'Cuentas por cobrar', 'page'=>'cuentas','section'=>''],
