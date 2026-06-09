@@ -26,10 +26,10 @@ if ($__isLocal) {
 } else {
     // ════════ PRODUCCIÓN ════════
     define('DB_HOST', 'localhost');
-    define('DB_NAME', 'vetpro');
+    define('DB_NAME', 'vet_market');
     define('DB_USER', 'root');
     define('DB_PASS', 'c4p1cu4$$');
-    define('BASE_URL', 'https://magus-ecommerce.com/vetpro');
+    define('BASE_URL', 'https://magus-ecommerce.com/petmarket');
     define('APP_ENV',  'production');
     define('MIGRATIONS_TOKEN', 'CAMBIAR_POR_TOKEN_LARGO_Y_ALEATORIO');
 }
